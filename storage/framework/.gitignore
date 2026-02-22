@@ -1,0 +1,12 @@
+*
+!.gitignore
+compiled.php
+config.php
+down
+events.scan.php
+maintenance.php
+routes.php
+routes.scan.php
+schedule-*
+services.json
+
